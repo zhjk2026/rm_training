@@ -63,9 +63,9 @@ static void MX_TIM4_Init(void);
 volatile uint32_t press_ms = 0; //时间
 uint32_t pwm_last = 0;           //上一次修改亮度的时间 
 int8_t  pwm_step = 1;             
-uint16_t servo_value = 1000;   
+uint16_t servo_value = 1000;   //当前CCR
 int8_t  servo_step = 20;//
-uint32_t servo_last = 0;
+uint32_t servo_last = 0;//修改时间
 /* USER CODE END 0 */
 
 /**

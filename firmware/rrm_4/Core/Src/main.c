@@ -102,7 +102,7 @@ HAL_ADC_Start (&hadc1);
 		{
 		}
 		ADC_Value =HAL_ADC_GetValue (&hadc1);
-		Battery_Voltage =ADC_Value /4096.0f*3.3f;
+		Battery_Voltage =ADC_Value /4095.0f*3.3f;
 		HAL_ADC_Start (&hadc1);
     /* USER CODE END WHILE */
 
