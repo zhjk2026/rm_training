@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"rrm_4\startup_stm32f103xb.o"
+"rrm_4\main.o"
+"rrm_4\stm32f1xx_it.o"
+"rrm_4\stm32f1xx_hal_msp.o"
+"rrm_4\stm32f1xx_hal_gpio_ex.o"
+"rrm_4\stm32f1xx_hal_adc.o"
+"rrm_4\stm32f1xx_hal_adc_ex.o"
+"rrm_4\stm32f1xx_hal.o"
+"rrm_4\stm32f1xx_hal_rcc.o"
+"rrm_4\stm32f1xx_hal_rcc_ex.o"
+"rrm_4\stm32f1xx_hal_gpio.o"
+"rrm_4\stm32f1xx_hal_dma.o"
+"rrm_4\stm32f1xx_hal_cortex.o"
+"rrm_4\stm32f1xx_hal_pwr.o"
+"rrm_4\stm32f1xx_hal_flash.o"
+"rrm_4\stm32f1xx_hal_flash_ex.o"
+"rrm_4\stm32f1xx_hal_exti.o"
+"rrm_4\system_stm32f1xx.o"
+--strict --scatter "rrm_4\rrm_4.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "rrm_4.map" -o rrm_4\rrm_4.axf
