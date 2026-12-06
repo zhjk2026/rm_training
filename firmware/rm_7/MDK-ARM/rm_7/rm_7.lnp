@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"rm_7\startup_stm32f103xb.o"
+"rm_7\main.o"
+"rm_7\stm32f1xx_it.o"
+"rm_7\stm32f1xx_hal_msp.o"
+"rm_7\stm32f1xx_hal_gpio_ex.o"
+"rm_7\stm32f1xx_hal_tim.o"
+"rm_7\stm32f1xx_hal_tim_ex.o"
+"rm_7\stm32f1xx_hal.o"
+"rm_7\stm32f1xx_hal_rcc.o"
+"rm_7\stm32f1xx_hal_rcc_ex.o"
+"rm_7\stm32f1xx_hal_gpio.o"
+"rm_7\stm32f1xx_hal_dma.o"
+"rm_7\stm32f1xx_hal_cortex.o"
+"rm_7\stm32f1xx_hal_pwr.o"
+"rm_7\stm32f1xx_hal_flash.o"
+"rm_7\stm32f1xx_hal_flash_ex.o"
+"rm_7\stm32f1xx_hal_exti.o"
+"rm_7\stm32f1xx_hal_uart.o"
+"rm_7\system_stm32f1xx.o"
+--strict --scatter "rm_7\rm_7.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "rm_7.map" -o rm_7\rm_7.axf
